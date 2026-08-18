@@ -25,3 +25,4 @@ Semantic Feature Fusion
 Spatial Memory
        ↓
 Embodied Agent
+More details will be added as the research progresses.
